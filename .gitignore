@@ -1,0 +1,6 @@
+# Git metadata of the nested Unity project stays local only; it is not published.
+My project (1)/.git
+
+# Local tooling artifacts.
+My project (1)/.atl/
+.vs/
